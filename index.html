@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>לוח זמנים לבית כנסת — חינם | תצוגת זמני היום, תפילות והלכה למסך</title>
+<meta name="description" content="לוח זמנים דיגיטלי חינמי לבית הכנסת: זמני היום ההלכתיים, שבתות וחגים, ספירת העומר, דף יומי, תזכורות תפילה והודעות קהילה — על כל מסך טלוויזיה. ללא תשלום, ללא פרסומות, עובד גם בלי אינטרנט.">
+<meta property="og:title" content="לוח זמנים לבית כנסת — חינם">
+<meta property="og:description" content="תצוגת זמנים הלכתית מלאה למסך בית הכנסת. חינם, בלי פרסומות, עובד אופליין.">
+<link rel="manifest" href="app/manifest.webmanifest">
+<link rel="icon" href="app/icon.png">
+<style>
+  :root {
+    --bg: #0a1628; --panel: rgba(20,32,54,0.6); --border: rgba(220,235,255,0.42);
+    --text: #e8edf5; --muted: #9fb8e0; --amber: #f4c668; --green: #5be08a;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: linear-gradient(180deg, #0a1628 0%, #0e1a30 60%, #12203a 100%);
+    color: var(--text);
+    font-family: 'Segoe UI', Arial, sans-serif;
+    min-height: 100vh;
+    line-height: 1.6;
+  }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 48px 24px; }
+  header { text-align: center; margin-bottom: 40px; }
+  h1 { font-size: clamp(32px, 6vw, 52px); font-weight: 600; }
+  h1 .amber { color: var(--amber); }
+  .sub { color: var(--muted); font-size: clamp(16px, 2.5vw, 20px); margin-top: 12px; }
+  .cta {
+    display: inline-block; margin-top: 28px; padding: 16px 42px;
+    background: var(--amber); color: #2a1a08; font-size: 20px; font-weight: 600;
+    border-radius: 12px; text-decoration: none; transition: transform 0.15s, box-shadow 0.15s;
+    box-shadow: 0 4px 24px rgba(244,198,104,0.25);
+  }
+  .cta:hover { transform: translateY(-2px); box-shadow: 0 8px 32px rgba(244,198,104,0.4); }
+  .free { margin-top: 14px; color: var(--green); font-size: 15px; }
+  .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; margin: 40px 0; }
+  .card { background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: 18px; }
+  .card h3 { font-size: 17px; margin-bottom: 6px; color: var(--amber); font-weight: 600; }
+  .card p { font-size: 14px; color: var(--muted); }
+  .howto { background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: 24px; margin: 32px 0; }
+  .howto h2 { font-size: 22px; margin-bottom: 14px; }
+  .howto ol { padding-right: 22px; color: var(--muted); }
+  .howto li { margin-bottom: 8px; }
+  footer { text-align: center; color: var(--muted); font-size: 13px; margin-top: 48px; border-top: 1px solid var(--border); padding-top: 20px; }
+  footer a { color: var(--muted); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>לוח זמנים <span class="amber">לבית הכנסת</span></h1>
+    <p class="sub">תצוגת זמני היום ההלכתיים למסך הקיר — יפה, מדויקת, ופשוט עובדת</p>
+    <a class="cta" href="app/luach.html">פתח את הלוח ›</a>
+    <p class="free">חינם לגמרי · בלי פרסומות · בלי הרשמה</p>
+  </header>
+
+  <div class="features">
+    <div class="card"><h3>כל הזמנים, מדויקים</h3><p>עלות השחר, ק״ש (מג״א וגר״א), חצות, מנחה, שקיעה, צאת הכוכבים ורבנו תם — מחושבים לפי מיקום בית הכנסת.</p></div>
+    <div class="card"><h3>שבתות, חגים וצומות</h3><p>הדלקת נרות, צאת שבת וחג, כניסת ויציאת צומות, ספירת העומר — הכל מופיע לבד בזמן הנכון.</p></div>
+    <div class="card"><h3>תזכורות תפילה</h3><p>משיב הרוח, ברכת השנים, יעלה ויבוא, על הניסים, עננו, הלל — לפי נוסח עדות המזרח או אשכנז, לבחירתכם.</p></div>
+    <div class="card"><h3>דף יומי ופרשת השבוע</h3><p>מתעדכנים אוטומטית כל יום וכל שבוע, ללא צורך בתחזוקה.</p></div>
+    <div class="card"><h3>הודעות לקהילה</h3><p>שיעורים, אירועים והודעות הגבאי — מתחלפות על המסך בקלות.</p></div>
+    <div class="card"><h3>עובד גם בלי אינטרנט</h3><p>אחרי הטעינה הראשונה הלוח ממשיך לפעול ולחשב את כל הזמנים גם ללא חיבור.</p></div>
+  </div>
+
+  <div class="howto">
+    <h2>איך תולים את זה על המסך? (3 דקות)</h2>
+    <ol>
+      <li>מחברים למסך הטלוויזיה מחשב קטן או סטרימר אנדרואיד עם דפדפן.</li>
+      <li>פותחים בדפדפן את הכתובת של הלוח ולוחצים ״פתח את הלוח״.</li>
+      <li>עוברים למסך מלא (F11). הלוח מזהה את העיר לבד — וזהו, הוא ירוץ מעכשיו בלי מגע.</li>
+    </ol>
+    <p style="margin-top:10px; font-size:13px;">טיפ: בהגדרות (גלגל השיניים) בוחרים נוסח, מוסיפים אירועים אישיים והודעות קהילה.</p>
+  </div>
+
+  <footer>
+    לוח זמנים · חינם לכל בית כנסת · <a href="privacy.html">מדיניות פרטיות</a>
+  </footer>
+</div>
+</body>
+</html>
