@@ -1,8 +1,12 @@
-[{
-  "relation": ["delegate_permission/common.handle_all_urls"],
-  "target": {
-    "namespace": "android_app",
-    "package_name": "PLACEHOLDER.will.be.set.at.wrap.time",
-    "sha256_cert_fingerprints": ["PLACEHOLDER:AFTER:FIRST:PLAY:UPLOAD:COPY:FROM:PLAY:APP:SIGNING"]
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.thedarklord135.luach",
+      "sha256_cert_fingerprints": [
+        "2D:00:44:4F:1D:29:0C:B8:88:CB:D5:4A:4E:AA:84:35:D6:D1:14:1D:1E:ED:8F:54:FC:60:B6:83:4E:E3:AF:80"
+      ]
+    }
   }
-}]
+]
